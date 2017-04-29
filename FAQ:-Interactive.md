@@ -1,4 +1,7 @@
-## FAQ
+***
+This applies to use of `interactive.py`
+***
+
 
 ### What are the system requirements?
 Your system must have Python 3 installed for this script to work.
