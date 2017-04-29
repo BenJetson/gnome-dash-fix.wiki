@@ -1,4 +1,4 @@
-Welcome to the gnome-dash-fix wiki!
+### Welcome to the gnome-dash-fix wiki!
 
 Use the links on the right to navigate.
 
