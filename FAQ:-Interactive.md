@@ -14,6 +14,7 @@ I have used this on GNOME Shell v3.22 and GNOME Shell v3.24 successfully. The sc
 ### A category is missing from defaults!
 I only implemented what I considered to be the most commonly used categories as "defaults" in the interactive script (if I missed one, let me know). Luckily, you can add more category folders by selecting option `2` from the main menu. For new folders, the `TITLE` should be a human readable short title, and it will appear on the dashboard. The `CATEGORIES` should be one of the FreeDesktop categories (see below).
 
+For information about which category folders are created by default, see [the Default Folders page](https://github.com/BenJetson/gnome-dash-fix/wiki/Default-Folders).
 For information about the categories, see [FreeDesktop.org's reference page](https://standards.freedesktop.org/menu-spec/latest/apa.html).
 
 ### How do I remove a category?
