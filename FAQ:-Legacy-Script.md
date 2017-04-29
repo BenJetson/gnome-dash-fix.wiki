@@ -1,5 +1,3 @@
-# Legacy FAQ
-
 ***
 This only applies to `appfixer.sh`
 ***
