@@ -1,5 +1,6 @@
 ***
-This applies to use of `interactive.py`
+This applies to use of `interactive.py`.
+
 Looking for help with `appfixer.sh`? Read the [Legacy FAQ](https://github.com/BenJetson/gnome-dash-fix/wiki/FAQ:-Legacy-Script).
 ***
 
