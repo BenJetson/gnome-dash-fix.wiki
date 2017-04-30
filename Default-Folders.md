@@ -50,6 +50,6 @@ By Default, both scripts will create the following folders that use their respec
 </tr>
 <tr>
 <td>Wine</td>
-<td>Wine, Wine-Programs-Accessories</td>
+<td>Wine, X-Wine, Wine-Programs-Accessories</td>
 </tr>
 </table>
